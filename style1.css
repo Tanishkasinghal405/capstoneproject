@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fashionista - E-commerce UI</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="topbar">
+    <div class="left">
+      <div class="brand">FASHIONISTA</div>
+      <div class="search">
+        <input placeholder="Search for products..." />
+      </div>
+    </div>
+
+    <button class="login">Login</button>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="inner">
+      <div class="hero-text">
+        <h1>Summer Sale is Here!</h1>
+        <p>Up to 50% off on selected styles. Refresh your wardrobe with the latest trends.</p>
+        <a class="btn-cta" href="#">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Filters -->
+    <aside class="filters">
+      <h4>Filters</h4>
+
+      <strong>Category</strong>
+      <label><input type="checkbox"> Men</label>
+      <label><input type="checkbox"> Women</label>
+      <label><input type="checkbox"> Accessories</label>
+
+      <br><br>
+      <strong>Price</strong>
+      <label><input type="checkbox"> Under $50</label>
+      <label><input type="checkbox"> $50 - $100</label>
+      <label><input type="checkbox"> $100+</label>
+
+      <br><br>
+      <strong>Color</strong>
+      <label><input type="checkbox"> Black</label>
+      <label><input type="checkbox"> White</label>
+      <label><input type="checkbox"> Blue</label>
+    </aside>
+
+    <!-- Products -->
+    <section class="products">
+
+      <!-- Tabs -->
+      <div class="category-tabs">
+        <div class="tab">Men</div>
+        <div class="tab">Women</div>
+        <div class="tab">Accessories</div>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="grid">
+
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300?text=Denim+Jacket">
+          <div class="title">Classic Denim Jacket</div>
+          <div class="price">$79.99</div>
+          <button class="add">Add to Cart</button>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300?text=White+Sneakers">
+          <div class="title">Men's White Sneakers</div>
+          <div class="price">$59.99</div>
+          <button class="add">Add to Cart</button>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300?text=Summer+Dress">
+          <div class="title">Women's Summer Dress</div>
+          <div class="price">$49.99</div>
+          <button class="add">Add to Cart</button>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300?text=Handbag">
+          <div class="title">Leather Handbag</div>
+          <div class="price">$120.00</div>
+          <button class="add">Add to Cart</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
