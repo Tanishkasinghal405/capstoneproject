@@ -1,108 +1,479 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Fashionista - E-commerce UI</title>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-  <!-- Link CSS -->
-  <link rel="stylesheet" href="style.css" />
-</head>
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fff;
+}
 
-<body>
+.top-bar {
+    background: #1a1a1a;
+    height: 70px;
+}
 
-  <!-- Header -->
-  <div class="topbar">
-    <div class="left">
-      <div class="brand">FASHIONISTA</div>
-      <div class="search">
-        <input placeholder="Search for products..." />
-      </div>
-    </div>
+header {
+    background: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
 
-    <button class="login">Login</button>
-  </div>
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="inner">
-      <div class="hero-text">
-        <h1>Summer Sale is Here!</h1>
-        <p>Up to 50% off on selected styles. Refresh your wardrobe with the latest trends.</p>
-        <a class="btn-cta" href="#">Shop Now</a>
-      </div>
-    </div>
-  </section>
+.search-box {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
 
-  <!-- Main -->
-  <main class="container">
+.search-box input {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 300px;
+}
 
-    <!-- Filters -->
-    <aside class="filters">
-      <h4>Filters</h4>
+.header-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
 
-      <strong>Category</strong>
-      <label><input type="checkbox"> Men</label>
-      <label><input type="checkbox"> Women</label>
-      <label><input type="checkbox"> Accessories</label>
+.header-buttons span {
+    font-size: 20px;
+    cursor: pointer;
+}
 
-      <br><br>
-      <strong>Price</strong>
-      <label><input type="checkbox"> Under $50</label>
-      <label><input type="checkbox"> $50 - $100</label>
-      <label><input type="checkbox"> $100+</label>
+.btn-login {
+    padding: 10px 25px;
+    border: 2px solid #333;
+    border-radius: 25px;
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+}
 
-      <br><br>
-      <strong>Color</strong>
-      <label><input type="checkbox"> Black</label>
-      <label><input type="checkbox"> White</label>
-      <label><input type="checkbox"> Blue</label>
-    </aside>
+.btn-login:hover {
+    background: #333;
+    color: white;
+}
 
-    <!-- Products -->
-    <section class="products">
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1600');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 50px;
+    color: white;
+}
 
-      <!-- Tabs -->
-      <div class="category-tabs">
-        <div class="tab">Men</div>
-        <div class="tab">Women</div>
-        <div class="tab">Accessories</div>
-      </div>
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
 
-      <!-- Product Grid -->
-      <div class="grid">
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 500px;
+    line-height: 1.6;
+}
 
-        <div class="card">
-          <img src="https://via.placeholder.com/400x300?text=Denim+Jacket">
-          <div class="title">Classic Denim Jacket</div>
-          <div class="price">$79.99</div>
-          <button class="add">Add to Cart</button>
-        </div>
+.btn-shop {
+    background: white;
+    color: #333;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+    transition: transform 0.3s;
+}
 
-        <div class="card">
-          <img src="https://via.placeholder.com/400x300?text=White+Sneakers">
-          <div class="title">Men's White Sneakers</div>
-          <div class="price">$59.99</div>
-          <button class="add">Add to Cart</button>
-        </div>
+.btn-shop:hover {
+    transform: scale(1.05);
+}
 
-        <div class="card">
-          <img src="https://via.placeholder.com/400x300?text=Summer+Dress">
-          <div class="title">Women's Summer Dress</div>
-          <div class="price">$49.99</div>
-          <button class="add">Add to Cart</button>
-        </div>
+.flash-banner {
+    background: #ff4757;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+}
 
-        <div class="card">
-          <img src="https://via.placeholder.com/400x300?text=Handbag">
-          <div class="title">Leather Handbag</div>
-          <div class="price">$120.00</div>
-          <button class="add">Add to Cart</button>
-        </div>
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    gap: 40px;
+}
 
-      </div>
-    </section>
-  </main>
+.sidebar {
+    width: 250px;
+}
 
-</body>
-</html>
+.filter-box {
+    margin-bottom: 30px;
+}
+
+.filter-box h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.filter-item {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.filter-item input {
+    cursor: pointer;
+}
+
+.content {
+    flex: 1;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.category-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.category-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cat-men {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.cat-women {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.cat-acc {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.categories h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.product {
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    background: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.product-img {
+    width: 100%;
+    height: 250px;
+    background: #f5f5f5;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.price {
+    color: #ff4757;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-cart {
+    background: #333;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-cart:hover {
+    background: #555;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin: 50px 0 40px;
+    font-weight: bold;
+}
+
+.best-sellers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto 50px;
+}
+
+.testimonials {
+    background: #f5f5f5;
+    padding: 60px 20px;
+    margin: 50px 0;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonial {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 0 auto 20px;
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial h4 {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.testimonial p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.newsletter {
+    background: #2c2c2c;
+    color: white;
+    padding: 60px;
+    text-align: center;
+    border-radius: 15px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.newsletter h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.newsletter p {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.btn-subscribe {
+    background: #ff4757;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.btn-subscribe:hover {
+    background: #ff3348;
+}
+
+footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 60px 40px 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto 40px;
+}
+
+.footer-col h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+}
+
+.footer-col a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: white;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social {
+    width: 40px;
+    height: 40px;
+    background: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.social:hover {
+    background: #555;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+    }
+    
+    .products, 
+    .categories, 
+    .best-sellers, 
+    .testimonials-grid, 
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero h1 {
+        font-size: 32px;
+    }
+    
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search-box input {
+        width: 100%;
+    }
+}
